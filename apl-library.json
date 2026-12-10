@@ -3,7 +3,7 @@
  "package": "onnx_graphsurgeon",
  "version": "1.0.0",
  "title": "مكتبة onnx_graphsurgeon للغة APL",
- "description": "مكتبة onnx_graphsurgeon للغة APL. كلمات عربية للغة APL تلف حزمة onnx_graphsurgeon.",
+ "description": "تعديل مخططات ONNX بأسماء عربية: الأنماط والتصدير.",
  "entry": "onnx_graphsurgeon_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
